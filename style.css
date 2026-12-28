@@ -367,3 +367,18 @@ input[type=checkbox] { width:22px; height:22px; min-height:0; flex:none; margin:
 :is(.lit,.rose) .line:is(:hover,:focus-visible):not(h3 *) { background:var(--ink); color:var(--paper) }
 .bottom .line { border-color:transparent; padding-inline:0 }
 .bottom .line:is(:hover,:focus-visible) { background:none; color:var(--accent) }
+
+/* Directional icons use the surrounding ink and scale with the label. */
+.id-arrow {
+  display:inline-block;
+  width:1em;
+  height:1em;
+  flex:none;
+  vertical-align:-.12em;
+  background-color:currentColor;
+  clip-path:polygon(5% 45%,77% 45%,48% 16%,55% 9%,96% 50%,55% 91%,48% 84%,77% 55%,5% 55%);
+}
+.id-arrow.id-left { rotate:180deg }
+.id-arrow.id-up { rotate:-90deg }
+.id-arrow.id-down { rotate:90deg }
+.id-arrow.id-diagonal { clip-path:polygon(12% 81%,75% 18%,28% 18%,28% 8%,92% 8%,92% 72%,82% 72%,82% 25%,19% 88%) }
